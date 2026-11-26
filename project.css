@@ -27,18 +27,6 @@
   margin-bottom: 0.25rem;
 }
 
-.footer {
-  border-top: 2px solid #00bcd4;
-}
-
-.footer-social img {
-  filter: grayscale(1) brightness(1.2);
-  transition: filter 0.2s;
-}
-.footer-social img:hover {
-  filter: none;
-}
-
 body.bg-dark {
   background: #181a1b !important;
 }

@@ -123,16 +123,6 @@
 .card-title.text-info {
     color: #00bcd4 !important;
 }
-.footer-social img {
-    width: 28px;
-    height: 28px;
-    vertical-align: middle;
-    filter: drop-shadow(0 2px 6px #00bcd4aa);
-    transition: transform 0.2s;
-}
-.footer-social a:hover img {
-    transform: scale(1.15);
-}
 @media (max-width: 600px) {
     .contact-section {
         padding: 24px 8px 18px 8px;
